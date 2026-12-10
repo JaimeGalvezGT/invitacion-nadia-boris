@@ -1,0 +1,23 @@
+INVITACION ONLINE - NADIA CABRERA & BORIS CABRERA (VERSION CORREGIDA)
+
+COMO SUBIRLA A INTERNET GRATIS (2 MINUTOS)
+Opcion 1 - Netlify Drop (la mas rapida):
+1. Descomprime este archivo ZIP en una carpeta.
+2. Entra a https://app.netlify.com/drop
+3. Arrastra y suelta la carpeta descomprimida (la que contiene index.html y la carpeta assets).
+4. Netlify te dara un enlace publico listo para compartir por WhatsApp.
+
+Opcion 2 - GitHub Pages / Hosting propio:
+1. Sube index.html y la carpeta assets completa a tu repositorio o carpeta public_html.
+2. No necesitas cambiar ninguna ruta; el archivo detecta automaticamente la URL donde esta alojado.
+
+COMO PROBARLA EN TU PC ANTES DE SUBIRLA
+- Descomprime todo el ZIP y haz doble clic en "Abrir_local.bat" (o abre index.html con Live Server en Visual Studio / VS Code).
+- Recuerda no abrir index.html con doble clic directo (file:///) porque los navegadores bloquean los modulos JS sin servidor.
+
+CORRECCIONES APLICADAS
+- Se elimino la ruta fija /26mg/12/NadiayBoris261226/ que rompia la pagina al subirla a otro dominio.
+- Se limpio el nombre de la carpeta de recursos (sin espacios ni simbolo &).
+- Se limpio el HTML inicial para que Angular arranque correctamente (sobre, sello, animaciones y scroll).
+- Se conecto Font Awesome por CDN para que todos los iconos se muestren sin cuadros vacios.
+- Se enlazaron las imagenes adicionales y la musica (cancion.mp3) que no venian descargadas en el ZIP original.
